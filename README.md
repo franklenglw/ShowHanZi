@@ -4,10 +4,14 @@
 
 安装：双击即可安装。
 
+演示视频：https://www.bilibili.com/video/BV1BRkezQEqY/
+
 # Show Hanzi Reference V1.5.0
 
 Although this plugin is called "Show Hanzi Reference ," it is not limited to that (Developed and tested in Glyphs 3, not tested in Glyphs4). It is an essential function-assisting plugin for Glyphs font design, displaying glyphs from any system font as reference characters in the background. At the same time, by modifying the XY coordinates as well as using rotation and scaling functions to assist design, it can greatly improve work efficiency.
 
 Install: double click to install it.
+
+Video：https://www.bilibili.com/video/BV1BRkezQEqY/
 
 Copyright © 2026 frankleng, All rights reserved.
