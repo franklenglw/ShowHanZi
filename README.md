@@ -1,8 +1,10 @@
 显示参考汉字 V1.5.0
 
-这个插件虽然叫“显示参考汉字”，但它不仅仅限于此。
+这个插件虽然叫“显示参考汉字”，但它不仅仅限于此（在Glyphs3中开发测试，未在Glyphs中测试过）。
 这是一个Glyphs字体设计必备的功能辅助插件，将任意系统字体中的字形在背景中作为参考字显示出来。
 同时，通过修改XY坐标以及旋转、放大功能达到辅助设计的目的，可大大提高工作效率。
+
+安装：双击即可安装。
 
 致谢与许可
 本插件是通过修改并整合以下开源项目构建而成的。我们由衷感谢原作者。
@@ -28,13 +30,15 @@
 
 # Show Hanzi V1.5.0
 
-Although this plugin is called "Show Reference Hanzi," it is not limited to that.
-It is an essential functional辅助 plugin for Glyphs font design, displaying glyphs from any system font as reference characters in the background.
+Although this plugin is called "Show Reference Hanzi," it is not limited to that (Developed and tested in Glyphs 3, not tested in Glyphs).
+It is an essential function-assisting plugin for Glyphs font design, displaying glyphs from any system font as reference characters in the background.
 At the same time, by modifying the XY coordinates as well as using rotation and scaling functions to assist design, it can greatly improve work efficiency.
 
 ## Credits & License
 
 This plugin is built by modifying and combining the following open-source projects. We are deeply grateful to the original authors.
+
+### Install: double click to install it.
 
 ### 1. AZ Shadow
 *   **Author**: Hugo Jourdan (@hugojourdan)
