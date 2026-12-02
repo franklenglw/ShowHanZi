@@ -34,11 +34,12 @@ Although this plugin is called "Show Reference Hanzi," it is not limited to that
 It is an essential function-assisting plugin for Glyphs font design, displaying glyphs from any system font as reference characters in the background.
 At the same time, by modifying the XY coordinates as well as using rotation and scaling functions to assist design, it can greatly improve work efficiency.
 
+### Install: double click to install it.
+
 ## Credits & License
 
 This plugin is built by modifying and combining the following open-source projects. We are deeply grateful to the original authors.
 
-### Install: double click to install it.
 
 ### 1. AZ Shadow
 *   **Author**: Hugo Jourdan (@hugojourdan)
